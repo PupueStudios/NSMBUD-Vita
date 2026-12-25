@@ -20,6 +20,6 @@ Any bugs report in Issues!
 
 ## Credits
 
-cy (me!) - Port & Intro anim
-kupiddo - Idea (Ily bro bro)
-AJ170 - Manual
+- cy (me!) - Port & Intro anim
+- kupiddo - Idea (Ily bro bro)
+- AJ170 - Manual
