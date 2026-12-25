@@ -14,7 +14,7 @@
 - Dump your own copy of the game's ``romfs`` folder and place it next to ``ApplyPatch.bat`` (so you have ``ApplyPatch.bat`` and ``romfs\`` side by side).
 - Run ``ApplyPatch.bat`` and wait.
 - Let it finish; the patched game data will be in ``out\romfs``.
-- Open VitaShell, connect your PS Vita to your PC and copy the ``out\romfs`` folder over to ``ux0:data/hos32vita/``.
+- Open VitaShell, connect your PS Vita to your PC and copy the ``out\romfs`` folder over to ``ux0:data/hos32vita/0100EA80032EA000``.
 
 Any bugs report in Issues!
 
