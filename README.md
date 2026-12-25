@@ -1,0 +1,20 @@
+# NSMBUD PSVita Port
+
+**YOU NEED TO BUY YOUR OWN COPY AND DUMP IT**
+
+> [!CAUTION]
+> This project IS vibecoded.
+
+## How to apply the patch
+
+- Go to the Release page and download the main zip (main.zip) and extract it.
+- Install the vpk that's inside and extract the ``hos32vita`` to ``ux0:data``
+- Download the patcher from the release page.
+- Extract it.
+- Dump your own copy of the game's ``romfs`` folder and place it next to ``ApplyPatch.bat`` (so you have ``ApplyPatch.bat`` and ``romfs\`` side by side).
+- Run ``ApplyPatch.bat`` and wait.
+- Let it finish; the patched game data will be in ``out\romfs``.
+- Open VitaShell, connect your PS Vita to your PC and copy the ``out\romfs`` folder over to ``ux0:data/hos32vita/``.
+
+Any bugs report in Issues!
+
