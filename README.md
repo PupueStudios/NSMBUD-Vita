@@ -8,7 +8,7 @@
 ## How to apply the patch
 
 - Go to the Release page and download the main zip (main.zip) and extract it.
-- Install the vpk that's inside and extract the ``hos32vita`` to ``ux0:data``
+- Install the vpk that's inside and extract the ``hos32vita`` folder to ``ux0:data``
 - Download the patcher from the release page.
 - Extract it.
 - Dump your own copy of the game's ``romfs`` folder and place it next to ``ApplyPatch.bat`` (so you have ``ApplyPatch.bat`` and ``romfs\`` side by side).
