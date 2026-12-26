@@ -3,7 +3,7 @@
 **YOU NEED TO BUY YOUR OWN COPY AND DUMP IT**
 
 > [!CAUTION]
-> This project IS vibecoded.
+> This project IS vibecoded. ALSO ANY ISSUES THAT YOU HAVE WITH IT THAT COMES FROM YOU RUNNING THE GAME WITHOUT GAMEOS WILL BE CLOSED, THIS **NEEDS** GAMEOS.
 
 ## How to apply the patch
 
@@ -16,7 +16,7 @@
 - Let it finish; the patched game data will be in ``out\romfs``.
 - Open VitaShell, connect your PS Vita to your PC and copy the ``out\romfs`` folder over to ``ux0:data/hos32vita/0100EA80032EA000``.
 
-Any bugs report in Issues!
+Report any bugs report in Issues!
 
 ## Credits
 
